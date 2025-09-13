@@ -1,0 +1,208 @@
+body {
+  background-color: hsl(216, 87%, 73%);
+  font-size: 18px;
+  display: flex;
+  justify-content: flex-start;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  background-color: hsl(0, 0%, 100%);
+
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  height: 650px;
+  width: 300px;
+  overflow: hidden;
+}
+.top {
+  background-color: rgba(81, 125, 162, 255);
+  position: relative;
+  top: 0px;
+  right: 0px;
+  width: 300px;
+  display: flex;
+}
+.tg {
+  color: white;
+  margin-left: 10px;
+  margin-top: 23px;
+}
+
+.avatar {
+  border-radius: 50%;
+  background-color: rgb(37, 150, 190);
+  width: 50px;
+  height: 50px;
+  margin-top: 8px;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lupa {
+  width: 30px;
+  height: 30px;
+  margin-left: 65px;
+  margin-top: 25px;
+}
+.three-lines {
+  width: 45px;
+  height: 45px;
+  margin-top: 15px;
+  margin-left: 10px;
+}
+
+.chat {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+  background-color: white;
+}
+h3 {
+  margin-left: 15px;
+  font-size: 18px;
+}
+.chat .chat-list {
+  padding: 15px 0px;
+}
+.name {
+  font-weight: bold;
+}
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+.time {
+  margin-left: 60px;
+}
+.time-2 {
+  margin-left: 132px;
+}
+.container-2 {
+  background-color: hsl(104, 85%, 84%);
+  width: 500px;
+  height: 650px;
+  display: flex;
+  align-items: flex-end;
+
+  flex-direction: column;
+  border-radius: 5px;
+  border-left: 3px solid;
+  overflow: hidden;
+}
+.top-2 {
+  width: 500px;
+  height: 80px;
+  background-color: rgba(81, 125, 162, 255);
+  display: flex;
+}
+.three-dots {
+  width: 50px;
+  height: 50px;
+  margin-left: 200px;
+  margin-top: 10px;
+}
+
+.white {
+  color: white;
+}
+.arrow {
+  width: 50px;
+  height: 50px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.grid {
+  width: 70px;
+  height: 70px;
+}
+.general {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.text-2 {
+  color: white;
+}
+
+.avatar-1 {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+.big-chat {
+  display: flex;
+  flex-direction: column;
+}
+.message-1 {
+  background-color: white;
+  width: 250px;
+  height: 60px;
+  border-radius: 15px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  border: 1px rgb(227, 227, 227);
+}
+.typing {
+  display: flex;
+  margin-top: 15px;
+  margin-left: -490px;
+  gap: 10px;
+}
+.heading {
+  font-size: 12px;
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+}
+.link {
+  margin-top: -12px;
+}
+.naming {
+  font-size: medium;
+}
+.soz {
+  margin-top: -5px;
+}
+.time-0 {
+  margin-left: 205px;
+  margin-top: -5px;
+}
+.time-1 {
+  margin-left: 205px;
+  margin-top: -15px;
+}
+.bottom {
+  background-color: white;
+  height: 50px;
+  width: 500px;
+  margin-top: 15px;
+  display: flex;
+}
+
+.write-here {
+  margin-left: 10px;
+  width: 350px;
+  height: 20px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  margin-top: 7px;
+}
+.micro {
+  width: 40px;
+  height: 40px;
+}
+.stiker {
+  width: 40px;
+  height: 40px;
+}
+.clip {
+  width: 40px;
+  height: 40px;
+}
